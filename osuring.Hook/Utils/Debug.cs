@@ -13,7 +13,10 @@ public static class Debug
     public static void AttachConsole()
     {
         AllocConsole();
-        Console.Clear();
+
+        Console.SetOut(new System.IO.StreamWriter(Console.OpenStandardOutput()) { AutoFlush = true });
+        Console.SetIn(new System.IO.StreamReader(Console.OpenStandardInput()));
+        Console.SetError(new System.IO.StreamWriter(Console.OpenStandardError()) { AutoFlush = true });
     }
 
     public static void DetachConsole()

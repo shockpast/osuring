@@ -1,6 +1,5 @@
 ﻿using HarmonyLib;
 using JetBrains.Annotations;
-using osuring.Hook.Utils;
 
 namespace osuring.Hook;
 
@@ -16,7 +15,7 @@ public static class Hook
         _harmony.PatchAll();
 
         //
-        Osu.Graphics.Notifications.ShowMessage("osuring loaded", Osu.Graphics.Color.GhostWhite);
+        Osu.Graphics.Notifications.ShowMessage("Loaded!", Osu.Graphics.Color.LightGreen);
         //
 
         return 0;

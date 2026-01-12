@@ -9,7 +9,7 @@ namespace osuring.Hook.Patches.Relax;
 
 [UsedImplicitly]
 [HarmonyPatch]
-internal static class ScoreSave
+internal static class ScoreSavePatch
 {
     //	Mods mods = Class507.class613_0.gclass76_0;
     //	if ((mods & Mods.Relax) <= Mods.None)

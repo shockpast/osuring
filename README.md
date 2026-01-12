@@ -8,3 +8,4 @@ it's basically [osu!patcher](https://github.com/rushiiMachine/osu-patcher) with 
 
 - misses
 - score saving
+- combo break

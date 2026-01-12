@@ -1,6 +1,4 @@
-﻿using System.Reflection;
-
-namespace osuring.Hook.Osu;
+﻿namespace osuring.Hook.Osu;
 
 public static class Assembly
 {
@@ -16,8 +14,6 @@ public static class Assembly
         if (_assembly == null || _module == null)
             throw new Exception("unable to find osu! executable");
     }
-
-    public static System.Reflection.Assembly assembly { get; private set; }
 
     public static Type GetType(string className) => _module.GetType(className, ignoreCase: false, throwOnError: true);
 }
